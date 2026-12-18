@@ -1,0 +1,1 @@
+I have admin commands And if I see anybody disrupting someone's privacy I will kick you up of the server
